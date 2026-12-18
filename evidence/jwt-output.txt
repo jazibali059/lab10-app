@@ -1,0 +1,5 @@
+Token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjEsInJvbGUiOiJzdHVkZW50IiwiZXhwIjoxNzk3NTk3MjMyfQ.hud6Fm6_5IPp6jaP_3WtKx-Tr_v7gqFHx6_6pFC_pcA
+Anyone can read the payload: { sub: 1, role: 'student', exp: 1797597232 }
+Original token: accepted
+Role changed to admin: rejected: bad signature
+Old token: rejected: expired

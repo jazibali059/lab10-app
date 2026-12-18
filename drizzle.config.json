@@ -1,0 +1,7 @@
+{
+  "dialect": "postgresql",
+  "driver": "pglite",
+  "schema": "./db/schema.ts",
+  "out": "./drizzle",
+  "dbCredentials": { "url": "./data/pgdata" }
+}
